@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,30:0a0f1e,70:0f172a,100:1e1b4b&height=280&section=header&text=Jeremy%20de%20la%20Cruz&fontSize=50&fontColor=e2e8f0&fontAlign=50&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Infrastructure%20%C2%B7%20La%20Vega%2C%20RD%20%F0%9F%87%A9%F0%9F%87%B4&descSize=14&descColor=64748b&descAlign=50&descAlignY=58&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,30:0a0f1e,70:0f172a,100:1e1b4b&height=280&section=header&text=Jeremy%20de%20la%20Cruz&fontSize=50&fontColor=e2e8f0&fontAlign=50&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Infrastructure%20%C2%B7%20Game%20Dev%20%C2%B7%20La%20Vega%2C%20RD%20%F0%9F%87%A9%F0%9F%87%B4&descSize=14&descColor=64748b&descAlign=50&descAlignY=58&animation=fadeIn" width="100%"/>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=building+systems+that+explain+themselves+%E2%80%94;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Linux+%C2%B7+CI%2FCD;quality+over+volume.+always.;SGCM+shipped+%C2%B7+thesis+defended+with+A%2B+%F0%9F%8E%93)](https://github.com/je7remy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=building+systems+that+explain+themselves+%E2%80%94;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Linux+%C2%B7+CI%2FCD;quality+over+volume.+always.;SGCM+shipped+%C2%B7+thesis+defended+with+A%2B+%F0%9F%8E%93;El+Templo+de+los+Ecos+%C2%B7+Godot+4+%C2%B7+demo+on+itch.io+%F0%9F%8E%AE)](https://github.com/je7remy)
 
 <br/>
 
@@ -30,13 +30,15 @@
 
 **Licenciado en Informática** por la Universidad Nacional Pedro Henríquez Ureña. Especialista de soporte técnico en sector **legal y gubernamental**.
 
+Desarrollador de videojuegos junior en mis ratos: creo **El Templo de los Ecos**, un roguelite de terror en Godot 4 con demo pública.
+
 Constructor de sistemas que resuelven problemas reales — con enfoque en la calidad por encima del volumen: tests, CI/CD, documentación viva, decisiones técnicas justificadas.
 
 <br/>
 
 ```yaml
 location  :  La Vega, República Dominicana
-focus     :  Backend · Infrastructure · DevOps
+focus     :  Backend · Infrastructure · DevOps · Game Dev (Godot)
 education :  UNPHU · Licenciatura en Informática (2026)
 languages :  Spanish (native) · English (intermediate)
 status    :  Open to remote & collaboration
@@ -132,6 +134,79 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 
 <br/>
 
+<!--- ═══════════════ GAME ═══════════════ --->
+
+<div align="center">
+
+## 🎮 &nbsp;Videojuego &nbsp;·&nbsp; El Templo de los Ecos
+
+<br/>
+
+<table width="90%">
+<tr>
+<td width="42%" valign="top" align="center">
+
+<a href="https://je7remy.itch.io/el-templo-de-los-ecos">
+  <img
+    src="assets/templo-ecos.jpg"
+    width="100%"
+    alt="El Templo de los Ecos: la protagonista con una antorcha frente a una entidad, en pixel art"
+  />
+</a>
+
+<br/><br/>
+
+![Godot](https://img.shields.io/badge/Godot%204-0d1117?style=flat-square&logo=godotengine&logoColor=818CF8)
+![GDScript](https://img.shields.io/badge/GDScript-0d1117?style=flat-square&logo=godotengine&logoColor=818CF8)
+![Pixel art](https://img.shields.io/badge/Pixel%20art-0d1117?style=flat-square)
+![GH Actions](https://img.shields.io/badge/CI%2FCD-0d1117?style=flat-square&logo=githubactions&logoColor=818CF8)
+![Android](https://img.shields.io/badge/Android-0d1117?style=flat-square&logo=android&logoColor=818CF8)
+![Windows](https://img.shields.io/badge/Windows-0d1117?style=flat-square&logo=windows&logoColor=818CF8)
+![Linux](https://img.shields.io/badge/Linux-0d1117?style=flat-square&logo=linux&logoColor=818CF8)
+![Talo](https://img.shields.io/badge/Talo-0d1117?style=flat-square)
+
+<br/><br/>
+
+[![itch.io](https://img.shields.io/badge/Jugar%20la%20demo-0f0f23?style=for-the-badge&logo=itchdotio&logoColor=818CF8)](https://je7remy.itch.io/el-templo-de-los-ecos)
+[![Game Jolt](https://img.shields.io/badge/Game%20Jolt-0f0f23?style=for-the-badge&logo=gamejolt&logoColor=818CF8)](https://gamejolt.com/games/el-templo-de-los-ecos/1125296)
+[![Web](https://img.shields.io/badge/Web%20del%20juego-0f0f23?style=for-the-badge&logo=githubpages&logoColor=818CF8)](https://je7remy.github.io/el-templo-de-los-ecos-web/)
+
+</td>
+<td width="58%" valign="middle" style="padding-left:20px">
+
+Roguelite de terror en **pixel art** hecho en **Godot 4**. Despiertas en un templo que no recuerdas, y cada piso te pone delante de una entidad que obedece una regla: el Testigo solo te ve si te mueves, el Ghoul de brasas va hacia la luz.
+
+Proyecto personal: diseño, programación y publicación. **Demo pública** en itch.io y Game Jolt.
+
+<br/>
+
+| &nbsp; | Feature |
+|:---:|:---|
+| 🏛️ | 27 pisos en dos arcos · 4 finales · 24 logros |
+| 👁️ | Entidades con máquinas de estados y reglas propias |
+| 🔥 | Combate con antorcha y armas · esquiva y vigor |
+| 💠 | Almas, Altar, Taller y desbloqueos entre partidas |
+| 🛡️ | La Vigilia · defensa por oleadas sin fin |
+| 🎮 | Teclado, mando y controles táctiles |
+| 🌐 | Español e inglés |
+| ☁️ | Ranking global y guardado en la nube (Talo) |
+| ✅ | CI/CD · pruebas y builds en cada versión |
+| 📦 | Windows · Linux · Android (APK) |
+
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<!--- ═══════════════ DIVIDER ═══════════════ --->
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e1b4b,50:312e81,100:1e1b4b&height=2&section=header" width="100%"/>
+
+<br/>
+
 <!--- ═══════════════ STACK ═══════════════ --->
 
 <div align="center">
@@ -188,6 +263,18 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 
 <br/><br/>
 
+**── Game Dev ──**
+
+<br/>
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" width="42" title="Godot Engine 4 · GDScript"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" width="42" title="Android (exportación APK)"/>
+&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" title="Python (herramientas de assets)"/>
+
+<br/><br/>
+
 **── Other ──**
 
 <br/>
@@ -197,8 +284,6 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="42" title="C#"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="42" title="PHP"/>
-&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" width="42" title="Godot Engine"/>
 &nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/archlinux/archlinux-original.svg" width="42" title="Arch Linux / Hyprland"/>
 
@@ -227,7 +312,7 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 <br/><br/>
 
 <p align="center">
-  <img width="60%" src="https://github-readme-tech-stack.vercel.app/api/cards?title=Most%20Used%20Technologies&theme=github_dark&titleColor=%237C83FF&lineCount=8&line1=Python%2CPython%2C95%3B&line2=FastAPI%2CFastAPI%2C90%3B&line3=PostgreSQL%2CPostgreSQL%2C85%3B&line4=Docker%2CDocker%2C80%3B&line5=SQLAlchemy%2CSQLAlchemy%2C75%3B&line6=TailwindCSS%2CTailwindCSS%2C70%3B&line7=Nginx%2CNginx%2C65%3B&line8=GitHub%20Actions%2CGitHubActions%2C60%3B"/>
+  <img width="60%" src="https://github-readme-tech-stack.vercel.app/api/cards?title=Most%20Used%20Technologies&theme=github_dark&titleColor=%237C83FF&lineCount=9&line1=Python%2CPython%2C95%3B&line2=FastAPI%2CFastAPI%2C90%3B&line3=PostgreSQL%2CPostgreSQL%2C85%3B&line4=Docker%2CDocker%2C80%3B&line5=SQLAlchemy%2CSQLAlchemy%2C75%3B&line6=TailwindCSS%2CTailwindCSS%2C70%3B&line7=Nginx%2CNginx%2C65%3B&line8=GitHub%20Actions%2CGitHubActions%2C60%3B&line9=Godot%2Cgodotengine%2C55%3B"/>
 </p>
 <br/><br/>
 
@@ -269,6 +354,7 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 + Tesis SGCM · sistema hospitalario de citas para HTQPJB · A+
 
 @@  ACTIVO                                                        @@
++ Desarrollando El Templo de los Ecos (Godot 4) · demo en itch.io y Game Jolt
 + Deployment independiente en producción
 + Estudiando sistemas distribuidos y observabilidad
 + Desarrollo full stack orientado a automatización y trazabilidad
@@ -283,8 +369,6 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 + Construyendo workflows eficientes para desarrollo y soporte TI
 
 @@  PAUSADO                                                       @@
-- Game development con Godot Engine
-- Proyectos experimentales de videojuegos estilo survival/horror
 - Ideas de tooling personalizado para desarrollo indie
 
 ```
