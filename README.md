@@ -182,7 +182,7 @@ Proyecto personal: diseño, programación y publicación. **Demo pública** en i
 
 | &nbsp; | Feature |
 |:---:|:---|
-| 🏛️ | 27 pisos en dos arcos · 4 finales · 24 logros |
+| 🏛️ | 37 pisos en tres arcos · 8 finales · 28 logros |
 | 👁️ | Entidades con máquinas de estados y reglas propias |
 | 🔥 | Combate con antorcha y armas · esquiva y vigor |
 | 💠 | Almas, Altar, Taller y desbloqueos entre partidas |
