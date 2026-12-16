@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,30:0a0f1e,70:0f172a,100:1e1b4b&height=280&section=header&text=Jeremy%20de%20la%20Cruz&fontSize=50&fontColor=e2e8f0&fontAlign=50&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Infrastructure%20%C2%B7%20Game%20Dev%20%C2%B7%20La%20Vega%2C%20RD%20%F0%9F%87%A9%F0%9F%87%B4&descSize=14&descColor=64748b&descAlign=50&descAlignY=58&animation=fadeIn" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,30:0a0f1e,70:0f172a,100:1e1b4b&height=280&section=header&text=Jeremy%20de%20la%20Cruz&fontSize=50&fontColor=e2e8f0&fontAlign=50&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Infrastructure%20%C2%B7%20Cybersecurity%20%C2%B7%20La%20Vega%2C%20RD%20%F0%9F%87%A9%F0%9F%87%B4&descSize=14&descColor=64748b&descAlign=50&descAlignY=58&animation=fadeIn" width="100%"/>
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=building+systems+that+explain+themselves+%E2%80%94;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Linux+%C2%B7+CI%2FCD;quality+over+volume.+always.;SGCM+shipped+%C2%B7+thesis+defended+with+A%2B+%F0%9F%8E%93;El+Templo+de+los+Ecos+%C2%B7+Godot+4+%C2%B7+full+game+on+itch.io+%F0%9F%8E%AE)](https://github.com/je7remy)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=building+systems+that+explain+themselves+%E2%80%94;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Docker+%C2%B7+Linux+%C2%B7+CI%2FCD;quality+over+volume.+always.;SGCM+shipped+%C2%B7+thesis+defended+with+A%2B+%F0%9F%8E%93;Linux+%C2%B7+Networking+%C2%B7+Blue+Team+%F0%9F%9B%A1%EF%B8%8F)](https://github.com/je7remy)
 
 <br/>
 
@@ -30,15 +30,13 @@
 
 **Licenciado en Informática** por la Universidad Nacional Pedro Henríquez Ureña. Especialista de soporte técnico en sector **legal y gubernamental**.
 
-Desarrollador de videojuegos junior en mis ratos: creo **El Templo de los Ecos**, un roguelite de terror en Godot 4, ya completo (en alfa).
-
 Constructor de sistemas que resuelven problemas reales — con enfoque en la calidad por encima del volumen: tests, CI/CD, documentación viva, decisiones técnicas justificadas.
 
 <br/>
 
 ```yaml
 location  :  La Vega, República Dominicana
-focus     :  Backend · Infrastructure · DevOps · Game Dev (Godot)
+focus     :  Backend · Infrastructure · DevOps · Cybersecurity
 education :  UNPHU · Licenciatura en Informática (2026)
 languages :  Spanish (native) · English (intermediate)
 status    :  Open to remote & collaboration
@@ -138,7 +136,7 @@ Trabajo final de grado — defendido y aprobado con **A+** · UNPHU La Vega, 202
 
 <div align="center">
 
-## 🎮 &nbsp;Videojuego &nbsp;·&nbsp; El Templo de los Ecos
+## 🎮 &nbsp;Proyecto personal &nbsp;·&nbsp; El Templo de los Ecos
 
 <br/>
 
@@ -354,7 +352,6 @@ Proyecto personal: diseño, programación y publicación. **Juego completo, en a
 + Tesis SGCM · sistema hospitalario de citas para HTQPJB · A+
 
 @@  ACTIVO                                                        @@
-+ Desarrollando El Templo de los Ecos (Godot 4) · juego completo en itch.io y Game Jolt
 + Deployment independiente en producción
 + Estudiando sistemas distribuidos y observabilidad
 + Desarrollo full stack orientado a automatización y trazabilidad
@@ -367,6 +364,7 @@ Proyecto personal: diseño, programación y publicación. **Juego completo, en a
 + Explorando arquitectura escalable y monitoreo de servicios
 + Gaming PC enthusiast · hardware tuning y rendimiento 1080p/1440p
 + Construyendo workflows eficientes para desarrollo y soporte TI
++ Proyecto personal: El Templo de los Ecos (Godot 4) · en alfa en itch.io y Game Jolt
 
 @@  PAUSADO                                                       @@
 - Ideas de tooling personalizado para desarrollo indie
