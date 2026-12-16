@@ -303,7 +303,7 @@ Proyecto personal: diseño, programación y publicación. **Juego completo, en a
 
 <br/>
 
-<img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=je7remy&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=818CF8&text_color=8892b0&icon_color=818CF8&border_radius=10" alt="stats"/>
+<img height="165" src="assets/stats.svg" alt="Estadísticas de GitHub"/>
 &nbsp;
 <img height="165" src="https://streak-stats.demolab.com?user=je7remy&theme=tokyonight&hide_border=true&background=0d1117&ring=818CF8&fire=818CF8&currStreakLabel=818CF8&sideLabels=8892b0&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=4a5568&border_radius=10" alt="streak"/>
 
@@ -324,7 +324,7 @@ Proyecto personal: diseño, programación y publicación. **Juego completo, en a
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=je7remy&bg_color=0d1117&color=818CF8&line=818CF8&point=e2e8f0&area=true&area_color=818CF820&hide_border=true&radius=8&custom_title=Contribution%20Graph" width="92%" alt="activity"/>
+<img src="assets/activity.svg" width="92%" alt="Gráfica de contribuciones"/>
 
 </div>
 
